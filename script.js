@@ -107,12 +107,12 @@ function showChristmasGift(number) {
 
   if (number === 1) {
     description.innerHTML = `
-      <h3>Un buono Sephora ♡</h3>
+      <h3>Un buono Wycon ♡</h3>
       <p>Anche se a te non serve truccarti perché sei già bellissima di tuo!</p>
     `;
   } else if (number === 2) {
     description.innerHTML = `
-      <h3>Una collana ♡</h3>
+      <h3>Una collana (che segna il nostro legame) ♡</h3>
       <p>Spero che ti piaccia e che quando la indosserai penserai a me. Ti amo 💕</p>
     `;
   } else {
